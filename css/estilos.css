@@ -1,0 +1,370 @@
+
+/* Configurações gerais */
+
+:root {
+    --preto: #101010;
+    --grafite: #191919;
+    --dourado: #d4af37;
+    --branco: #f5f5f5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--preto);
+    color: var(--branco);
+    font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho */
+
+.navbar {
+    background-color: var(--grafite) !important;
+    border-bottom: 1px solid var(--dourado);
+}
+
+.nav-link:hover {
+    color: var(--dourado);
+}
+
+.text-warning {
+    color: var(--dourado) !important;
+}
+
+/* Banner principal */
+
+.hero {
+    min-height: 85vh;
+    padding: 80px 0;
+    background: radial-gradient(
+        circle at 80% 50%,
+        #40321c,
+        #101010 65%
+    );
+}
+
+.destaque {
+    letter-spacing: 3px;
+}
+
+/* Botão personalizado */
+
+.btn-warning {
+    background-color: var(--dourado);
+    border-color: var(--dourado);
+    color: var(--preto);
+    transition: 0.3s;
+}
+
+.btn-warning:hover {
+    background-color: #f1d16b;
+    border-color: #f1d16b;
+    transform: translateY(-3px);
+}
+
+/* Símbolo da barbearia */
+
+.simbolo-barbearia {
+    width: min(320px, 100%);
+    aspect-ratio: 1;
+    margin: auto;
+    border: 2px solid var(--dourado);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 130px;
+    color: var(--dourado);
+    background-color: var(--grafite);
+    box-shadow: 0 0 50px #d4af3733;
+}
+
+/* Responsividade */
+
+@media (max-width: 991px) {
+    .hero {
+        text-align: center;
+        padding: 60px 0;
+    }
+
+    .simbolo-barbearia {
+        width: min(220px, 100%);
+        font-size: 90px;
+    }
+}
+
+/* Sobre Nós */
+
+.sobre {
+    background-color: var(--grafite);
+}
+
+.sobre-visual {
+    min-height: 350px;
+    padding: 40px 20px;
+    border: 1px solid var(--dourado);
+    border-radius: 15px;
+    background: linear-gradient(
+        145deg,
+        #252525,
+        #101010
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.sobre-simbolo {
+    font-size: 100px;
+    color: var(--dourado);
+}
+
+.diferencial {
+    background-color: var(--preto);
+    border: 1px solid #514526;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.diferencial:hover {
+    border-color: var(--dourado);
+    transform: translateY(-5px);
+}
+
+/* Sobre Nós */
+
+.sobre {
+    background-color: var(--grafite);
+}
+
+.sobre-visual {
+    min-height: 350px;
+    padding: 40px 20px;
+    border: 1px solid var(--dourado);
+    border-radius: 15px;
+    background: linear-gradient(
+        145deg,
+        #252525,
+        #101010
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.sobre-simbolo {
+    font-size: 100px;
+    color: var(--dourado);
+}
+
+.diferencial {
+    background-color: var(--preto);
+    border: 1px solid #514526;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.diferencial:hover {
+    border-color: var(--dourado);
+    transform: translateY(-5px);
+}
+/* Seção Serviços */
+
+.servicos {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+.servico-card {
+    background-color: #191919;
+    color: #ffffff;
+    border: 1px solid #665528;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.servico-card:hover {
+    transform: translateY(-10px);
+    border-color: #d4af37;
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.2);
+}
+
+.servico-icone {
+    font-size: 4rem;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.servico-card .card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.servico-card .card-text {
+    color: #cccccc;
+    line-height: 1.8;
+}
+
+.servico-card .btn {
+    background-color: #d4af37;
+    border-color: #d4af37;
+    color: #111111;
+    padding: 10px 30px;
+}
+
+.servico-card .btn:hover {
+    background-color: #f5d76e;
+}
+/* Seção Depoimentos */
+
+.depoimentos {
+    background-color: #191919;
+    color: #ffffff;
+}
+
+.depoimento {
+    background-color: #111111;
+    border: 1px solid #665528;
+    border-radius: 15px;
+    padding: 40px 15%;
+    max-width: 900px;
+    min-height: 300px;
+    margin: 0 auto;
+}
+
+.estrelas {
+    color: #d4af37;
+    font-size: 2rem;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.depoimento p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #dddddd;
+    font-style: italic;
+}
+
+.depoimento h4 {
+    color: #d4af37;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+.depoimento span {
+    color: #aaaaaa;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 10%;
+}
+/* Seção de contato */
+
+.contato {
+    background-color: #111111;
+    color: #ffffff;
+}
+
+.texto-dourado {
+    color: #d4af37;
+}
+
+.formulario-contato {
+    background-color: #181818;
+    padding: 2rem;
+    border: 1px solid #d4af3750;
+    border-radius: 1rem;
+}
+
+.formulario-contato .form-label {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.formulario-contato .form-control {
+    background-color: #222222;
+    color: #ffffff;
+    border: 1px solid #444444;
+    padding: 0.9rem;
+}
+
+.formulario-contato .form-control::placeholder {
+    color: #aaaaaa;
+}
+
+.formulario-contato .form-control:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 0 0.2rem #d4af3730;
+}
+
+.btn-dourado {
+    background-color: #d4af37;
+    color: #111111;
+    font-weight: bold;
+}
+
+.btn-dourado:hover {
+    background-color: #b8962e;
+    color: #111111;
+}
+/* Rodapé */
+
+.rodape {
+    background-color: #111111;
+    color: #ffffff;
+    border-top: 1px solid #d4af37;
+}
+
+.rodape a {
+    color: #d4af37;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.rodape a:hover {
+    color: #ffffff;
+}
+
+.rodape hr {
+    border-color: #d4af37;
+    margin: 2rem 0;
+}
+
+.rodape .credito {
+    color: #aaaaaa;
+    font-size: 0.9rem;
+}
+/* Imagem principal da barbearia */
+
+.imagem-banner {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid #d4af37;
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.2);
+}
+
+@media (max-width: 768px) {
+    .imagem-banner {
+        height: 280px;
+        margin-top: 30px;
+    }
+}
+/* Imagens dos serviços */
+
+.imagem-servico {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+}
